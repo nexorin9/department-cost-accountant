@@ -1,0 +1,15 @@
+.env
+node_modules/
+dist/
+build/
+data/
+logs/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+score.json

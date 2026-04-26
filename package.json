@@ -1,0 +1,40 @@
+{
+  "name": "department-cost-accountant",
+  "version": "1.0.0",
+  "description": "科室病种作业成本核算与标杆对比系统 - 用作业成本法规则自动计算各科室各病种的真实成本，并与公开标杆数据进行对标",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "cost-accountant": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli/index.ts",
+    "analyze": "tsx src/cli/index.ts analyze -d data/ -c data/ -o output/ -f all",
+    "benchmark": "tsx src/cli/index.ts benchmark -d data/"
+  },
+  "keywords": [
+    "hospital",
+    "cost-accounting",
+    "drg",
+    "abc-costing",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "csv-parser": "^3.0.0",
+    "figlet": "^1.7.0",
+    "js-yaml": "^4.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.5.8",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.0",
+    "playwright": "^1.59.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
